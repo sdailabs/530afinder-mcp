@@ -1,0 +1,10 @@
+{
+  "name": "530afinder",
+  "version": "1.0.3",
+  "description": "IRC 530A Trump Account gift finder and 530A vs 529 vs Roth IRA calculator MCP server",
+  "mcpServers": {
+    "530afinder": {
+      "httpUrl": "https://530afinder.com/api/mcp"
+    }
+  }
+}

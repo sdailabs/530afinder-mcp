@@ -1,0 +1,37 @@
+{
+  "asOf": "2026-12-21",
+  "sourceUrl": "https://530afinder.com/",
+  "statutoryCaps": {
+    "irc530aAnnualCapUsd": 5000,
+    "irc128EmployerMatchCapUsd": 2500,
+    "employerMatchCountsInside530aCap": true,
+    "federalPilotUsd": 1000,
+    "federalPilotBirthYears": [2025, 2028],
+    "federalPilotRequiresUsCitizenAndSsn": true,
+    "federalPilotExcludedFromAnnualCap": true,
+    "donorGiftsExcludedFromAnnualCap": true,
+    "custodialRothIraAnnualCapUsd": 7500
+  },
+  "referenceSharePricesUsd": {
+    "SPCX": 155,
+    "ANT": 155,
+    "disclaimer": "Illustrative editable reference prices as of December 2026 only; not live brokerage quotes or investment advice."
+  },
+  "donorGifts": [
+    { "id": "dell", "donor": "Michael and Susan Dell", "amount": "$250 / child", "type": "cash", "status": "Deposited", "asOf": "2026-10-09", "eligibility": "Born 2016-2024 in ZIPs <= $117,300 median family income (U.S. Census ACS ZCTA estimate), or military bases" },
+    { "id": "slootman", "donor": "Brenda and Frank Slootman", "amount": "$1,000 / child", "type": "cash", "status": "Deposited", "asOf": "2026-11-19", "eligibility": "Montana children born in 2023 or 2024" },
+    { "id": "mehta", "donor": "Jash and Neil Mehta", "amount": "$100 / child", "type": "cash", "status": "Deposited", "asOf": "2026-11-16", "eligibility": "San Francisco children born 2016-2024" },
+    { "id": "bisignano", "donor": "Frank Bisignano", "amount": "$250 / child", "type": "cash", "status": "Deposited", "asOf": "2026-10-29", "eligibility": "Born 2018-2024 in Brooklyn ZIP 11234" },
+    { "id": "loeb", "donor": "Margaret & Daniel Loeb Found.", "amount": "$184.94 / child", "type": "cash", "status": "Deposited", "asOf": "2026-12-04", "eligibility": "Born 2019-2026 in Brooklyn ZIP 11213" },
+    { "id": "gerstner", "donor": "Brad Gerstner", "amount": "$250 / child", "type": "cash", "status": "Deposited", "asOf": "2026-10-13", "eligibility": "Indiana children born 2023-2024 in ZIPs <= $150,000 median family income" },
+    { "id": "shotwell", "donor": "Gwynne and Robert Shotwell", "amount": "1 SpaceX share (NASDAQ: SPCX)", "type": "stock", "status": "Arriving", "asOf": "2026-12-14", "eligibility": "Born 2009-2015 in ZIPs <= $57,000 median family income" },
+    { "id": "musk", "donor": "SpaceX and Elon Musk", "amount": "2 SpaceX shares (NASDAQ: SPCX)", "type": "stock", "status": "Arriving", "asOf": "2026-12-21", "eligibility": "Born on or before Dec 31, 2026, claimed by Dec 2028" },
+    { "id": "dalio", "donor": "Ray and Barbara Dalio", "amount": "$250 / child", "type": "cash", "status": "Expected", "asOf": "2025-12-18", "eligibility": "Connecticut children born 2016-2025 in ZIPs < $150,000 median family income" },
+    { "id": "sf-anon", "donor": "Anonymous SF Donor", "amount": "~$500 / child", "type": "cash", "status": "Expected", "asOf": "2026-02-07", "eligibility": "Babies born in San Francisco in 2026" },
+    { "id": "brown", "donor": "Tom and Michelle Brown", "amount": "1 Anthropic share (NASDAQ: ANT)", "type": "stock", "status": "Expected", "asOf": "2026-12-11", "eligibility": "Eligible children born 2022-2026" }
+  ],
+  "disclosures": {
+    "nonGovernment": "530aFinder is an independent informational tool not affiliated with the IRS, U.S. Treasury, U.S. Census Bureau, NASDAQ, TrumpAccounts.gov, or any listed donor or employer.",
+    "censusZcta": "ZIP code median family income lookups use U.S. Census Bureau ACS 5-Year ZCTA statistical estimates, not official IRS or donor rulings."
+  }
+}

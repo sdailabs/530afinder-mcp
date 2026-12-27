@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.530afinder/tax530a",
+  "title": "530aFinder",
+  "description": "IRC 530A Trump Account gift finder and 530A vs 529 vs Roth IRA calculator MCP server",
+  "version": "1.0.3",
+  "websiteUrl": "https://530afinder.com",
+  "repository": {
+    "url": "https://github.com/sdailabs/530afinder-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://530afinder.com/api/mcp"
+    }
+  ]
+}
