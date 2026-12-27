@@ -1,5 +1,7 @@
 # 530aFinder MCP Server & 2026 IRC §530A Reference Data
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sdailabs-530afinder-mcp-bf41dc8f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sdailabs-530afinder-mcp-bf41dc8f)
+
 Official remote **Model Context Protocol (MCP)** integration guide and structured 2026 reference rules for **[530aFinder](https://530afinder.com/)** — an independent, free IRC §530A Trump Account calculator, donor gift finder, and 530A vs. 529 vs. Custodial Roth IRA comparison tool.
 
 - **Interactive Calculator & Live ZIP Lookup (30,083 U.S. ZCTAs):** https://530afinder.com/
