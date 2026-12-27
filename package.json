@@ -1,0 +1,48 @@
+{
+  "name": "530afinder-mcp",
+  "version": "1.0.3",
+  "description": "Remote MCP server guide, CLI helper, and 2026 IRC §530A Trump Account reference rules for 530aFinder (https://530afinder.com)",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./rules": "./data/rules-2026.json"
+  },
+  "bin": {
+    "530afinder-mcp": "./bin/530afinder-mcp.mjs"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "index.mjs",
+    "bin/530afinder-mcp.mjs",
+    "data/rules-2026.json",
+    "server.json",
+    "glama.json",
+    "gemini-extension.json"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "irc-530a",
+    "trump-account",
+    "form-4547",
+    "529-plan",
+    "personal-finance",
+    "tax-calculator",
+    "530afinder"
+  ],
+  "homepage": "https://530afinder.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdailabs/530afinder-mcp.git"
+  },
+  "bugs": {
+    "url": "https://530afinder.com/contact"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
