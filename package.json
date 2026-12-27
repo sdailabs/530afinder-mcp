@@ -9,7 +9,7 @@
     "./rules": "./data/rules-2026.json"
   },
   "bin": {
-    "530afinder-mcp": "./bin/530afinder-mcp.mjs"
+    "530afinder-mcp": "bin/530afinder-mcp.mjs"
   },
   "files": [
     "README.md",
@@ -36,7 +36,7 @@
   "homepage": "https://530afinder.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sdailabs/530afinder-mcp.git"
+    "url": "git+https://github.com/sdailabs/530afinder-mcp.git"
   },
   "bugs": {
     "url": "https://530afinder.com/contact"
